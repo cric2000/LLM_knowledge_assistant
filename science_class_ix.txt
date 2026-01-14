@@ -1,0 +1,11 @@
+# Science Class IX - Knowledge Base
+
+## Chapter 5: The Fundamental Unit of Life
+
+### Cell Organelles
+Large and complex cells, including cells from multicellular organisms, need a lot of chemical activities to support their complicated structure and function. To keep these activities of different kinds separate from each other, these cells use membrane-bound little structures (or ‘organelles’) within themselves. 
+
+#### Mitochondria
+Mitochondria are known as the powerhouse of the cell. Mitochondria have two membrane coverings. The outer membrane is porous while the inner membrane is deeply folded. These folds increase surface area for ATP-generating chemical reactions. The energy required for various chemical activities needed for life is released by mitochondria in the form of ATP (Adenosine triphosphate) molecules. ATP is known as the energy currency of the cell. The body uses energy stored in ATP for making new chemical compounds and for mechanical work.
+
+Mitochondria are strange organelles in the sense that they have their own DNA and ribosomes. Therefore, mitochondria are able to make some of their own proteins.

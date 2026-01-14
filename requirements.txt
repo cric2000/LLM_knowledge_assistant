@@ -1,0 +1,16 @@
+django
+djangorestframework
+django-cors-headers
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+faiss-cpu
+pypdf
+sentence-transformers
+python-dotenv
+drf-spectacular
+django-environ
+gunicorn
+whitenoise
+djangorestframework-simplejwt
