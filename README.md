@@ -10,9 +10,17 @@ A RAG-based API built with Django, Groq, and FAISS to answer questions from docu
 
 ## Setup
 
-### Prerequisites
-- Docker & Docker Compose
-- Groq API Key
+### 1. Environment Configuration
+Create a `.env` file by copying the template:
+```bash
+cp .env.example .env
+```
+Update the `GROQ_API_KEY` in your `.env` file. You can generate one from the [Groq Console](https://console.groq.com/keys).
+
+### 2. Run with Docker
+```bash
+docker-compose up --build
+```
 
 ## Authentication
 This API uses **JWT (JSON Web Token)** for secure authentication.
